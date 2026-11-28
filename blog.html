@@ -1,82 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://kit.fontawesome.com/ede7efe612.js" crossorigin="anonymous"></script>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="style.css">
-    <title>ПИВОВАРУС</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203829">
+  <meta name="description" content="Четыре песнопения о Пивоварусе, утренней заре, силе хмеля и щедром урожае.">
+  <title>Книга песнопений — Великий Пивоварус</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/Oglavie-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <nav>
-        <div class="logo">
-            <i class="fa-solid fa-beer-mug-empty"></i>
-            <a href="#">PIVOVARUS HMEL</a>
-        </div>
-        <div class="nav-links">
-            <a class="selected" href="index.html">Главная</a>
-            <a href="blog.html">История</a>
-            <a href="about.html">О себе</a>
-        </div>
-    </nav>
-
-
-    <h1 class="page-title">Истории</h1>
-
-    <div class="content">
-        <div class="post-list">
-            
-            <div class="post-item">
-                <h3>НАЗВАНИЕ</h3>
-                <div class="info">
-                    <h5>дата</h5>
-                    <h5>|</h5>
-                    <h5>АВТОР</h5>
-                </div>
-                <p>ТЕКСТ</p>
-                <div class="buttons">
-                    <button>Подробнее</button>
-                </div>
-            </div>
-
-            <div class="post-item">
-                <h3>НАЗВАНИЕ</h3>
-                <div class="info">
-                    <h5>дата</h5>
-                    <h5>|</h5>
-                    <h5>АВТОР</h5>
-                </div>
-                <p>ТЕКСТ</p>
-                <div class="buttons">
-                    <button>Подробнее</button>
-                </div>
-            </div>
-
-
-        </div>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><span class="icon i-hop" aria-hidden="true"></span><span>Пивоварус</span></a>
+      <nav aria-label="Главное меню"><a href="index.html">Главная</a><a href="blog.html" aria-current="page">Песнопения</a><a href="about.html">О Пивоварусе</a></nav>
+      <a class="write-link" href="mailto:pivovarus.hmel@mail.ru"><span class="icon i-feather" aria-hidden="true"></span>Написать</a>
     </div>
-
-
-    <footer>
-        <div class="socials">
-            <a href="https://steamcommunity.com/groups/pivovar_hmel" target="_blank">
-                <i class="fa-brands fa-steam"></i> 
-            </a>
-            <a href="https://www.youtube.com/channel/UCm0M_zKeuP2f2EaL_CM9y3A" target="_blank">
-                <i class="fa-brands fa-youtube"></i>
-            </a>
-            <a href="https://github.com/WiftKey/PIVOVARUS/tree/main" target="_blank">
-                <i class="fa-brands fa-github"></i>
-            </a>
-            </div>
-        <p>pivovarus.hmel@mail.ru</p>
-    </footer>
-
-
+  </header>
+  <main id="main">
+    <header class="page-intro">
+      <div class="wrap intro-inner">
+        <div>
+          <p class="kicker"><span aria-hidden="true">✦</span> Хмельная летопись</p>
+          <h1>Книга песнопений</h1>
+        </div>
+        <img class="intro-vine" src="assets/hops.webp" width="768" height="512" alt="">
+      </div>
+      <div class="book-rule" aria-hidden="true"><span>❖</span></div>
+    </header>
+    <div class="wrap reading-layout">
+      <aside>
+        <nav class="contents" id="contents" aria-labelledby="contents-title">
+          <h2 id="contents-title"><span class="icon i-book-open" aria-hidden="true"></span>Оглавление</h2>
+          <ul>
+          <li><a href="#molitva">Пивоварусова молитва</a></li>
+          <li><a href="#grozny">Грозный Пивоварус</a></li>
+          <li><a href="#zarya">Пивоварусова заря</a></li>
+          <li><a href="#urozhay">Жжение Хмеля</a></li>
+          </ul>
+        </nav>
+      </aside>
+      <div class="readings">
+      <article class="entry" id="molitva" aria-labelledby="molitva-title">
+        <p class="entry-meta">14 марта · 01:49 <span aria-hidden="true">/</span> ЕБАЧОК</p>
+        <h2 id="molitva-title">Пивоварусова молитва</h2>
+        <p class="entry-subtitle">Путь к спасению через пивной храм</p>
+        <div class="verses">
+          <p>О, великий Пивоварус, защитник и заступник всех пивоваров! Просим тебя, огради наши трубы от засорения, Поддержи наше солодоварение и дрожжевание, Пусть наши баки будут всегда полны свежего пива.</p>
+          <p>Ниспошли нам благоприятный брожение и чистоту вкуса, Позволь нам создавать напиток, который радует сердца и души, И да будет наше пиво хвалено и уважаемо, Как святое напиток, который едут пить с любовью и благодарностью.</p>
+          <p>Помоги нам сохранить древние традиции пивоварения, И защити наши преданные поклонники от пагубного воздействия безвкусного пива. Слава тебе, о, великий Пивоварус, Прими эту молитву, и даруй нам свою милость и благословение!</p>
+        </div>
+        <a class="back-link" href="#contents">К оглавлению</a>
+      </article>
+      <article class="entry" id="grozny" aria-labelledby="grozny-title">
+        <p class="entry-meta">14 марта · 17:18 <span aria-hidden="true">/</span> ЕБАЧОК</p>
+        <h2 id="grozny-title">Грозный Пивоварус</h2>
+        <p class="entry-subtitle">молитва за вечное пиво и могучую силу хмеля</p>
+        <div class="verses">
+          <p>О, беззаконный враг Пивоваруса, ты, чьи зловонные силы стремятся разрушить наши пивные планы! Пусть ярость Пивоваруса обрушится на тебя, как гнев праведного Божества на нечестивых! Пусть твои карманы будут истощены, твои кеги пусты, а твои дегустационные залы заполнены лишь скверной и гнилью! Пусть гнилые дрожжи твоего пива сведут тебя с ума, а пивоварня твоя будет пустой пустыней! Пусть всякий, кто противится Пивоварусу, подвергнется его гневу и проклятию! Аминь!</p>
+        </div>
+        <a class="back-link" href="#contents">К оглавлению</a>
+      </article>
+      <article class="entry" id="zarya" aria-labelledby="zarya-title">
+        <p class="entry-meta">22 апреля · 21:51 <span aria-hidden="true">/</span> ЕБАЧОК</p>
+        <h2 id="zarya-title">Пивоварусова заря</h2>
+        <p class="entry-subtitle">утренняя молитва души и пива</p>
+        <div class="verses">
+          <p>Благословен Отец Наш, Творец всех сортов пива, Источник вдохновения и даритель благословения! Спасибо Тебе за этот новый день, который Ты мне даровал, для того чтобы вновь восхвалять Твое величие и славу.</p>
+          <p>Пожалуйста, возьми в свою могущественную руку мои труды и старания варить пиво, помоги мне найти идеальное сочетание солода, хмеля и воды, чтобы создать напиток, который принесет радость и утешение всем, кто его попробует.</p>
+          <p>Даруй мне силу и умение преодолевать все трудности и препятствия на пути к совершенству, помоги мне развиваться и совершенствоваться в искусстве пивоварения, чтобы мои пивные творения приносили радость и удовлетворение многим.</p>
+          <p>Благослови мои руки, чтобы они были ловкими и точными во время работы, ум мой, чтобы он был ясен и интуитивен в выборе ингредиентов, и сердце мое, чтобы оно было чистым и исполнено любви к процессу творчества.</p>
+          <p>Пусть каждая капля моего пива будет наполнена не только вкусом, но и духом любви и преданности, который я вкладываю в каждую бутылку, каждый бочонок, каждый глоток, который кто-то примет.</p>
+          <p>И пусть пиво, которое я варю, помогает людям отдохнуть, насладиться моментом, разделить радость и праздник, а также познать глубину и богатство вкуса и аромата, которые Ты, Великий Пивоварус, предназначил для нас.</p>
+          <p>Аминь.</p>
+        </div>
+        <a class="back-link" href="#contents">К оглавлению</a>
+      </article>
+      <article class="entry" id="urozhay" aria-labelledby="urozhay-title">
+        <p class="entry-meta">22 апреля · 21:50 <span aria-hidden="true">/</span> ЕБАЧОК</p>
+        <h2 id="urozhay-title">Жжение Хмеля</h2>
+        <p class="entry-subtitle">Молитва за Обильный Урожай</p>
+        <div class="verses">
+          <p>О, Великий Пивоварус, услышь мою молитву,<br>
+Помоги мне вырастить урожай хмеля сытый,<br>
+Пусть он будет крепким, ароматным и вкусным,<br>
+Дай мне силу и мудрость, чтоб ухаживать за ним.</p>
+          <p>Пусть земля будет плодородной и благосклонной,<br>
+Пусть солнце светит ярко, а дождь идет своевременно,<br>
+Дай мне терпение и любовь к труду своему,<br>
+Чтобы урожай был обильным и радовал всю душу.</p>
+          <p>Пусть мои пивные напитки будут достойными,<br>
+Чтобы люди вкусили их и увидели в них чудо,<br>
+Великий Пивоварус, прими мою молитву,<br>
+И помоги мне создать пиво, что станет легендой.</p>
+          <p>Аминь.</p>
+        </div>
+        <a class="back-link" href="#contents">К оглавлению</a>
+      </article>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html"><span class="icon i-hop" aria-hidden="true"></span><span>Пивоварус</span></a>
+      <div class="socials" aria-label="Пивоварус в сети">
+        <a href="https://steamcommunity.com/groups/pivovar_hmel">Steam</a>
+        <a href="https://www.youtube.com/channel/UCm0M_zKeuP2f2EaL_CM9y3A">YouTube</a>
+        <a href="https://github.com/WiftKey/PIVOVARUS">GitHub</a>
+      </div>
+      <a class="footer-mail" href="mailto:pivovarus.hmel@mail.ru"><span class="icon i-mail" aria-hidden="true"></span>pivovarus.hmel@mail.ru</a>
+    </div>
+  </footer>
 </body>
-
 </html>
