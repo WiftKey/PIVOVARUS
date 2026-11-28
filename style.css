@@ -6,12 +6,12 @@
 }
 :root {
   color-scheme: light;
-  --forest: #203829;
+  --forest: #242b23;
   --ink: #253527;
   --muted: #555b4b;
   --gold: #c5a24c;
   --bronze: #795c23;
-  --paper: #faf7ee;
+  --paper: #f8f3e7;
   --rule: #cfc4a9;
   --display: Oglavie, Georgia, serif;
   --serif: Georgia, "Times New Roman", serif;
@@ -48,24 +48,36 @@ a:focus-visible { outline: 3px solid #a4771f; outline-offset: 5px; }
 .write-link .icon { color: #e2c367; }
 .write-link:hover { background: #344b36; }
 
-.cover, .page-intro { position: relative; background: radial-gradient(ellipse at 75% 45%, #f3e4bf, transparent 59%), #f8f1df; }
+.cover, .page-intro { position: relative; isolation: isolate; background: #22251e; color: #f7edd9; }
+.cover-art, .intro-landscape { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 68% 72%; }
+.cover::before, .page-intro::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #151a16f2 0%, #151a16d9 24%, #171a1666 52%, transparent 75%); }
+.cover .kicker, .page-intro .kicker { color: #ebc67a; }
+.cover .text-link { color: #fff2d7; text-decoration-color: #d5b270; }
+.cover .button { background: #e8c589; border-color: #e8c589; color: #29281f; }
+.cover .button:hover { background: #f7dba3; }
+.cover .button .icon { color: #5c4a2d; }
+.archive-portrait { margin-block: 1.3rem .25rem; }
+.archive-portrait summary { cursor: pointer; color: var(--muted); text-decoration: underline; text-underline-offset: .22em; }
+.archive-portrait img { width: min(14rem, 90%); margin-block: .75rem; }
+.intro-landscape { object-position: 50% 40%; }
+.page-intro::before { background: linear-gradient(90deg, #171b15ee 0%, #171b15dc 35%, #171b1575 62%, #171b1515); }
 .cover-inner { position: relative; isolation: isolate; min-height: clamp(29.5rem, 37vw, 35rem); display: flex; align-items: center; }
 .cover-copy { position: relative; z-index: 1; width: 49%; padding-block: 3.35rem 3.65rem; }
 .kicker, .card-date, .entry-meta { font: 650 .78rem/1.5 var(--sans); letter-spacing: .15em; text-transform: uppercase; color: var(--bronze); }
 .kicker { display: flex; align-items: center; gap: .7rem; }
 .kicker span { display: inline-flex; align-items: center; gap: .65rem; color: #a98438; font-size: .95rem; }
 .kicker span::before { content: ""; width: 1.8rem; height: 1px; background: currentColor; }
-.cover h1 { margin: 1.1rem 0 1.25rem; font-size: clamp(5.65rem, 8.7vw, 8.6rem); line-height: .91; color: var(--forest); }
+.cover h1 { margin: 1.1rem 0 1.25rem; font-size: clamp(5.65rem, 8.7vw, 8.6rem); line-height: .91; color: #f8edd5; }
 .cover h1 span { display: block; width: fit-content; transform: scaleX(1.1); transform-origin: left center; }
-.motto { max-width: 25em; font: italic clamp(1.15rem, 1.7vw, 1.5rem)/1.4 var(--serif); color: #434b38; text-wrap: pretty; }
+.motto { max-width: 25em; font: italic clamp(1.15rem, 1.7vw, 1.5rem)/1.4 var(--serif); color: #f4e7cd; text-wrap: pretty; }
 .cover-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1.65rem; margin-top: 1.7rem; }
 .button { display: inline-flex; justify-content: center; align-items: center; gap: .65rem; min-height: 3rem; padding: .7rem 1.25rem; border: 1px solid var(--forest); border-radius: 2px; background: var(--forest); color: #fff9e6; font: 600 .95rem/1.35 var(--sans); text-decoration: none; }
 .button .icon { color: #e6cb7f; }
 .button:hover { background: #354f36; }
 .text-link, .back-link { display: inline-block; padding: .3rem 0; font: 600 .92rem/1.5 var(--sans); text-decoration-color: #a28d58; text-underline-offset: .33rem; }
 .text-link:hover, .back-link:hover { color: var(--bronze); }
-.cover-art { position: absolute; inset: 0 -2.5% 0 auto; width: 65%; display: flex; align-items: center; justify-content: flex-end; z-index: -1; mix-blend-mode: multiply; pointer-events: none; }
-.cover-art img { width: 100%; height: 100%; object-fit: contain; object-position: right center; mask-image: linear-gradient(90deg, transparent, #000 26%, #000 96%, transparent), linear-gradient(0deg, transparent, #000 5%, #000 95%, transparent); mask-composite: intersect; }
+
+
 .book-rule { position: absolute; bottom: 0; left: 0; right: 0; height: 4px; border-block: 1px solid #bbac81; display: grid; place-items: center; }
 .book-rule span { position: absolute; color: #9d803c; background: var(--paper); padding: 0 .5rem; line-height: 1; font-size: 1.05rem; }
 
@@ -85,7 +97,7 @@ a:focus-visible { outline: 3px solid #a4771f; outline-offset: 5px; }
 .page-intro { overflow: clip; }
 .intro-inner { display: flex; min-height: 14rem; align-items: center; justify-content: space-between; gap: 1rem; }
 .page-intro h1, .biography h1 { font-size: clamp(3.4rem, 6.8vw, 6.2rem); line-height: 1.02; margin-top: 1rem; }
-.intro-vine { max-width: 32%; width: 19rem; height: 11rem; object-fit: contain; mix-blend-mode: multiply; mask-image: radial-gradient(ellipse, #000 55%, transparent 77%); }
+
 .reading-layout { display: grid; grid-template-columns: minmax(13rem,1fr) minmax(0,2.5fr); gap: clamp(2rem,6vw,6rem); padding-block: 3.3rem 4.5rem; }
 .contents { position: sticky; top: 1.5rem; padding-block: 1rem; border-block: 3px double var(--rule); scroll-margin-top: 1rem; }
 .contents h2 { display: flex; align-items: center; gap: .65rem; margin-bottom: .7rem; font: 600 1.12rem/1.5 var(--serif); text-transform: none; }
@@ -121,7 +133,7 @@ footer .brand .icon { width: 1.45rem; height: 1.45rem; }
   .masthead-inner { gap: 1.6rem; }
   .masthead nav { gap: 1.2rem; }
   .card-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.4rem; }
-  .cover-art { width: 64%; right: -2%; }
+
 }
 @media (max-width: 45rem) {
   .wrap { width: 90%; }
@@ -132,13 +144,17 @@ footer .brand .icon { width: 1.45rem; height: 1.45rem; }
   .masthead nav { grid-column: 1/-1; grid-row: 2; margin: 0; justify-content: space-between; gap: .6rem; }
   .masthead nav a { min-height: 2.6rem; font-size: .92rem; }
   .masthead nav [aria-current="page"]::after { bottom: .2rem; }
+  .cover { display: flex; flex-direction: column; }
+  .cover-art { position: static; order: 2; height: auto; aspect-ratio: 16/9; z-index: 0; }
+  .cover::before { display: none; }
+  .cover .book-rule { z-index: 1; }
   .cover-inner { flex-direction: column; align-items: stretch; min-height: auto; }
-  .cover-copy { width: 100%; padding: 2.1rem 0 0; }
+  .cover-copy { width: 100%; padding: 2.1rem 0 1.7rem; }
   .cover h1 { font-size: clamp(4.6rem, 15vw, 6.4rem); line-height: .94; margin-block: .85rem 1.05rem; }
   .motto { max-width: 26em; font-size: 1.16rem; }
   .cover-actions { margin-top: 1.15rem; gap: .4rem 1.05rem; }
-  .cover-art { position: relative; width: min(100%, 27rem); height: auto; aspect-ratio: 1.44; margin: .6rem auto .6rem; right: auto; align-self: center; }
-  .cover-art img { object-fit: cover; object-position: right center; mask-image: linear-gradient(90deg, transparent, #000 14%, #000 96%, transparent), linear-gradient(0deg, transparent, #000 8%, #000 95%, transparent); }
+
+
   .collection { padding-block: 2.15rem 3rem; }
   .section-heading { flex-wrap: wrap; gap: .1rem .75rem; margin-bottom: 1rem; }
   .section-heading h2 { font-size: 2.65rem; }
@@ -147,7 +163,7 @@ footer .brand .icon { width: 1.45rem; height: 1.45rem; }
   .card-copy h3 { font-size: 1.24rem; }
   .card-date, .entry-meta { letter-spacing: .1em; }
   .intro-inner { min-height: 10.5rem; }
-  .intro-vine { max-width: 23%; height: 6.5rem; }
+
   .page-intro h1 { font-size: clamp(2.85rem, 8vw, 4.25rem); }
   .reading-layout { grid-template-columns: 1fr; padding-block: 1.8rem 3rem; gap: 2.1rem; }
   .biography { grid-template-columns: 1fr; padding-block: 2rem 3rem; gap: 2rem; }
@@ -162,7 +178,7 @@ footer .brand .icon { width: 1.45rem; height: 1.45rem; }
   .card-grid { grid-template-columns: 1fr; }
   .hymn-card { display: grid; grid-template-columns: 32% 1fr; }
   .plate { height: 100%; min-height: 7.4rem; aspect-ratio: auto; border: 0; border-right: 1px solid var(--rule); }
-  .plate img { object-fit: contain; }
+  .plate img { object-fit: cover; }
   .card-copy p { margin-top: .42rem; }
   .card-date { margin-bottom: .35rem; }
   .footer-mail { flex-basis: 100%; }
