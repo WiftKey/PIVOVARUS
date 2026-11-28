@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#22251e">
-  <meta name="description" content="Артбук Пивоваруса. Три живописных полотна о брате Хомяке, карта Таро «Шут», карточка персонажа и промты.">
-  <title>Артбук Пивоваруса — Полотна и персонаж</title>
+  <meta name="description" content="Дизайн-код Пивоваруса. Палитра, типографика, канон персонажа, композиция, стиль текстов и три рабочих промта.">
+  <title>Артбук — Дизайн-код Пивоваруса</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" href="assets/fonts/Oglavie-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -22,104 +22,156 @@
     </div>
   </header>
   <main id="main">
-    <section class="opening">
-      <div class="wrap opening-grid">
-        <div class="opening-text">
-          <p class="folio-kicker">Живопись и эскизы</p>
-          <h1>Артбук <span>Пивоваруса</span></h1>
-          <p class="standfirst">У брата Хомяка есть своя полка в библиотеке, кружка в трактире и грядка в монастырском саду.</p>
-          <nav class="folio-contents" aria-label="Разделы артбука">
-            <a href="#canvases">Полотна</a><a href="#arcana">Таро</a><a href="#brother">Персонаж</a><a href="#studio">Мастерская</a>
-          </nav>
-        </div>
-        <figure class="opening-plate">
-          <a class="art-link " href="assets/artbook/library.webp" data-art data-title="Ночная рукопись" data-note="Пока свет скользит по сводам скриптория, брат разворачивает свиток." aria-label="Рассмотреть работу «Ночная рукопись»">
-            <img src="assets/artbook/library-small.webp" srcset="assets/artbook/library-small.webp 768w, assets/artbook/library.webp 1664w" sizes="(max-width: 720px) 90vw, 60vw" alt="Огромная монастырская библиотека в золотом свете. Среди старых книг крошечный хомяк в чёрной мантии читает свиток." fetchpriority="high" width="1664" height="936">
-            <span class="enlarge-mark" aria-hidden="true">⤢</span>
-          </a>
-          <figcaption><strong>Ночная рукопись</strong><span>Скрипторий</span></figcaption>
-        </figure>
+    <header class="guide-head">
+      <div class="wrap guide-head-inner">
+        <div><p class="guide-label">Артбук</p><h1>Дизайн-код Пивоваруса</h1>
+        <p class="guide-intro">Техническое задание для иллюстраций, карт Таро и текстов Хмельной летописи.</p></div>
+        <a class="button" href="assets/artbook/design-code-ru.txt" download>Скачать ТЗ в TXT</a>
       </div>
-    </section>
-    <section class="wrap folio-section" id="canvases" aria-labelledby="canvases-title">
-      <div class="folio-heading"><h2 id="canvases-title">Из жизни брата</h2>
-        <p>В скриптории ищите свиток. В этих двух сценах героя выдают кружка и молодая лоза.</p></div>
-      <div class="canvas-pair">
-      <figure><a class="art-link " href="assets/artbook/tavern.webp" data-art data-title="Последняя кружка" data-note="Дождь задержал путника в трактире. У очага нашлась кружка и для него." aria-label="Рассмотреть работу «Последняя кружка»">
-            <img src="assets/artbook/tavern-small.webp" srcset="assets/artbook/tavern-small.webp 768w, assets/artbook/tavern.webp 1664w" sizes="(max-width: 720px) 90vw, 43vw" alt="Трактир с тёмными балками и хмелем под потолком. У бочек хомяк держит кружку пива." loading="lazy" width="1664" height="936">
+    </header>
+    <div class="wrap guide-layout" id="studio">
+      <aside><nav class="guide-nav" aria-label="Разделы дизайн-кода">
+        <h2>Содержание</h2>
+        <a href="#palette">Палитра</a>
+        <a href="#fonts">Типографика</a>
+        <a href="#brother">Персонаж и мотивы</a>
+        <a href="#canvases">Композиция</a>
+        <a href="#arcana">Карта Таро</a>
+        <a href="#writing">Стиль текста</a>
+        <a href="#prompts">Промты</a>
+      </nav></aside>
+      <div class="guide-body">
+        <section class="spec-section" id="palette" aria-labelledby="palette-title">
+          <h2 id="palette-title">Палитра</h2>
+          <p>При построении сцены начните с тени и зелени. Охрой выделите шерсть. Самый светлый янтарь оставьте на стороне источника света.</p>
+          <div class="swatches"><article class="swatch-item"><div class="chip" style="--chip:#242322"></div><h3>Мантия</h3><button type="button" class="value-copy" data-copy="#242322" aria-label="Скопировать #242322"><code>#242322</code><i aria-hidden="true"></i></button><p>Глубокая тень в складках и силуэт героя.</p></article>
+            <article class="swatch-item"><div class="chip" style="--chip:#505C36"></div><h3>Лоза</h3><button type="button" class="value-copy" data-copy="#505C36" aria-label="Скопировать #505C36"><code>#505C36</code><i aria-hidden="true"></i></button><p>Листья и чешуйки хмелевых шишек.</p></article>
+            <article class="swatch-item"><div class="chip" style="--chip:#BF792C"></div><h3>Охра</h3><button type="button" class="value-copy" data-copy="#BF792C" aria-label="Скопировать #BF792C"><code>#BF792C</code><i aria-hidden="true"></i></button><p>Основной тон шерсти, тёплое дерево.</p></article>
+            <article class="swatch-item"><div class="chip" style="--chip:#E3B966"></div><h3>Янтарь</h3><button type="button" class="value-copy" data-copy="#E3B966" aria-label="Скопировать #E3B966"><code>#E3B966</code><i aria-hidden="true"></i></button><p>Свет на стекле, камне и краях шерсти.</p></article>
+            <article class="swatch-item"><div class="chip" style="--chip:#F3E9D6"></div><h3>Пергамент</h3><button type="button" class="value-copy" data-copy="#F3E9D6" aria-label="Скопировать #F3E9D6"><code>#F3E9D6</code><i aria-hidden="true"></i></button><p>Бумага, светлая грудка и поля макета.</p></article></div>
+        </section>
+        <section class="spec-section" id="fonts" aria-labelledby="fonts-title">
+          <h2 id="fonts-title">Типографика</h2>
+          <div class="type-list">
+            <div class="type-row"><div class="type-sample slavonic">Хмельная летопись</div><div><button class="value-copy" data-copy="Oglavie" type="button" title="Скопировать название"><span data-value>Oglavie</span><i aria-hidden="true"></i></button><p>Название проекта и крупные заголовки. Набирайте короткие строки прописными.</p></div></div>
+            <div class="type-row"><div class="type-sample literary">Солод, хмель и вода</div><div><button class="value-copy" data-copy="Georgia" type="button" title="Скопировать название"><span data-value>Georgia</span><i aria-hidden="true"></i></button><p>Основной текст песнопений и книжные цитаты. Сохраняйте обычный регистр и абзацы.</p></div></div>
+            <div class="type-row"><div class="type-sample interface">Открыть образец</div><div><button class="value-copy" data-copy="Segoe UI" type="button" title="Скопировать название"><span data-value>Segoe UI</span><i aria-hidden="true"></i></button><p>Навигация, подписи к образцам и элементы управления. Резервная гарнитура — Arial.</p></div></div>
+          </div>
+        </section>
+        <section class="spec-section" id="brother" aria-labelledby="brother-title">
+          <h2 id="brother-title">Персонаж и мотивы</h2>
+          <div class="spec-pair"><figure><a class="art-link" href="assets/artbook/turnaround.webp" data-art data-title="Карточка персонажа" data-note="Эталон внешности и костюма в четырёх ракурсах." aria-label="Рассмотреть работу «Брат Хомяк»">
+            <img src="assets/artbook/turnaround-small.webp" srcset="assets/artbook/turnaround-small.webp 768w, assets/artbook/turnaround.webp 1448w" sizes="(max-width: 820px) 90vw, 38vw" alt="Исходная карточка Brother Hamster. Вид спереди, левый профиль, вид со спины и правый профиль." loading="lazy" width="1448" height="1086">
             <span class="enlarge-mark" aria-hidden="true">⤢</span>
-          </a>
-        <figcaption><h3>Последняя кружка</h3><p>Дождь задержал путника в трактире. У очага нашлась кружка и для него.</p></figcaption></figure>
-      <figure><a class="art-link " href="assets/artbook/garden.webp" data-art data-title="Первый побег" data-note="На рассвете брат обходит хмельник. Молодому побегу нужна опора." aria-label="Рассмотреть работу «Первый побег»">
-            <img src="assets/artbook/garden-small.webp" srcset="assets/artbook/garden-small.webp 768w, assets/artbook/garden.webp 1664w" sizes="(max-width: 720px) 90vw, 43vw" alt="Террасный монастырский сад на рассвете. Среди огромных листьев и шишек хмеля маленький монах ухаживает за лозой." loading="lazy" width="1664" height="936">
-            <span class="enlarge-mark" aria-hidden="true">⤢</span>
-          </a>
-        <figcaption><h3>Первый побег</h3><p>На рассвете брат обходит хмельник. Молодому побегу нужна опора.</p></figcaption></figure>
-      </div>
-    </section>
-    <section class="arcana-section" id="arcana" aria-labelledby="arcana-title">
-      <div class="wrap arcana-grid">
-        <div class="arcana-image"><a class="art-link tarot-art" href="assets/artbook/fool.webp" data-art data-title="Шут" data-note="Нулевой аркан" aria-label="Рассмотреть работу «Шут»">
-            <img src="assets/artbook/fool-small.webp" srcset="assets/artbook/fool-small.webp 600w, assets/artbook/fool.webp 1024w" sizes="(max-width: 512px) 80vw, 304px" alt="Карта Таро. Маленький хомяк-монах с узелком и белой собакой стоит у залитого солнцем обрыва." loading="lazy" width="1024" height="1536">
+          </a><figcaption>Эталон персонажа · четыре ракурса</figcaption></figure>
+            <dl class="rule-list"><div><dt>Внешность</dt><dd>Сирийский золотистый хомяк. Охристая шерсть, белая грудка, небольшие округлые уши. Сверяйте профиль морды и пропорции лап с карточкой.</dd></div>
+            <div><dt>Костюм</dt><dd>Тяжёлая чёрная монашеская мантия с капюшоном. В освещённых складках должна читаться толщина ткани. На груди — небольшой золотой крест.</dd></div>
+            <div><dt>Действие и реквизит</dt><dd>В библиотеке брат читает свиток, в трактире держит кружку, в саду подвязывает побег. Подберите предмет под действие и размер лап.</dd></div></dl>
+          </div>
+          <div class="motif-strip"><img src="assets/artbook/harvest-detail.webp" width="536" height="300" alt="Лоза огибает каменную арку, шишки свисают под сводом." loading="lazy"><div><h3>Хмель в архитектуре</h3><p>Ведите стебель вдоль колонны, арки или скального уступа. Покажите, за что цепляется лоза и куда падает тень крупной шишки.</p></div></div>
+        </section>
+        <section class="spec-section" id="canvases" aria-labelledby="canvases-title">
+          <h2 id="canvases-title">Композиция</h2>
+          <p>Горизонтальное полотно, 16:9. Сначала задайте масштаб пространства, затем положение героя и направление света. Хомяк занимает малую часть общего плана и смещён от центра.</p>
+          <div class="composition">
+            <div class="study-frame" data-view="whole"><a class="art-link" href="assets/artbook/library.webp" data-art data-title="Скрипторий" data-note="Образец композиции 16:9. Луч из окна указывает на свиток." aria-label="Рассмотреть работу «Ночная рукопись»">
+            <img src="assets/artbook/library-small.webp" srcset="assets/artbook/library-small.webp 768w, assets/artbook/library.webp 1664w" sizes="(max-width: 820px) 90vw, 63vw" alt="Огромная монастырская библиотека в золотом свете. Среди старых книг крошечный хомяк в чёрной мантии читает свиток." loading="lazy" width="1664" height="936">
             <span class="enlarge-mark" aria-hidden="true">⤢</span>
           </a></div>
-        <div class="arcana-copy">
-          <p class="folio-kicker">Старшие арканы · 0</p>
-          <h2 id="arcana-title">Шут</h2>
-          <p class="standfirst">У самого края брат поднял нос к солнцу. Весь его скарб уместился в узелке на палочке.</p>
-          <p>Белая собака подпрыгивает у его лап. За уступом скала растворяется в тумане, а хмель поднимается по камню и переходит в золотую рамку карты.</p>
-        </div>
-      </div>
-    </section>
-    <section class="wrap folio-section model-section" id="brother" aria-labelledby="brother-title">
-      <div class="folio-heading"><div><p class="folio-kicker">Карточка персонажа</p><h2 id="brother-title">Брат Хомяк</h2></div>
-        <p>Золотистый сирийский хомяк, белая грудка, тяжёлая чёрная мантия. Сбоку из-под рукава видна розовая лапа, со спины — широкий капюшон.</p></div>
-      <a class="art-link model-art" href="assets/artbook/turnaround.webp" data-art data-title="Брат Хомяк" data-note="Карточка персонажа, четыре ракурса" aria-label="Рассмотреть работу «Брат Хомяк»">
-            <img src="assets/artbook/turnaround-small.webp" srcset="assets/artbook/turnaround-small.webp 768w, assets/artbook/turnaround.webp 1448w" sizes="(max-width: 1024px) 90vw, 928px" alt="Исходная карточка Brother Hamster. Вид спереди, левый профиль, вид со спины и правый профиль." loading="lazy" width="1448" height="1086">
+            <div class="detail-choices" role="group" aria-label="Разбор композиции"><button type="button" data-detail="whole" aria-pressed="true">Общий план</button><button type="button" data-detail="vine" aria-pressed="false">Хмель и фактура</button><button type="button" data-detail="reader" aria-pressed="false">Масштаб героя</button></div>
+            <p class="detail-caption" aria-live="polite">Арка слева задаёт передний план. Главный свет входит из окна справа и по диагонали попадает на стол.</p>
+          </div>
+          <dl class="rule-list"><div><dt>Свет</dt><dd>Задайте один доминирующий источник. Объедините тени в крупные массы, а направленным светом выделите предмет действия.</dd></div>
+            <div><dt>Фактура</dt><dd>Имитация масла на холсте. Широкими мазками мастихина обозначьте камень и дерево. На освещённых рёбрах листьев и складок сохраните заметный рельеф краски.</dd></div>
+            <div><dt>Проверка масштаба</dt><dd>Уменьшите изображение до миниатюры. Должны читаться пространство и направление света. Откройте оригинал и проверьте, различимы ли герой, его поза и предмет в лапах.</dd></div></dl>
+          <div class="sample-pair"><figure><a class="art-link" href="assets/artbook/tavern.webp" data-art data-title="Трактир" data-note="Образец действия и света. Кружка в лапах, отражения ламп на дереве." aria-label="Рассмотреть работу «Последняя кружка»">
+            <img src="assets/artbook/tavern-small.webp" srcset="assets/artbook/tavern-small.webp 768w, assets/artbook/tavern.webp 1664w" sizes="(max-width: 720px) 90vw, 32vw" alt="Трактир с тёмными балками и хмелем под потолком. У бочек хомяк держит кружку пива." loading="lazy" width="1664" height="936">
             <span class="enlarge-mark" aria-hidden="true">⤢</span>
-          </a>
-    </section>
-    <section class="studio-section" id="studio" aria-labelledby="studio-title"><div class="wrap folio-section">
-      <div class="folio-heading"><h2 id="studio-title">Мастерская</h2><p>Палитра, шрифты и два промта для новых работ о брате Хомяке.</p></div>
-      <details class="composition"><summary>Разбор полотна «Ночная рукопись»</summary>
-        <div class="composition-grid">
-          <div class="study-frame" data-view="whole"><img src="assets/artbook/library.webp" width="1664" height="936" loading="lazy" alt="Своды скриптория, лоза у колонны и освещённый стол со свитком."></div>
-          <div><div class="detail-choices" role="group" aria-label="Фрагмент полотна">
-            <button type="button" data-detail="whole" aria-pressed="true">Вся сцена</button>
-            <button type="button" data-detail="vine" aria-pressed="false">Лоза</button>
-            <button type="button" data-detail="reader" aria-pressed="false">Чтец</button>
-          </div><p class="detail-caption" aria-live="polite">Тёмная арка слева и янтарное окно справа задают глубину. Диагональ света ведёт взгляд к столу.</p></div>
-        </div>
-      </details>
-      <h3 class="study-title">Палитра</h3>
-      <div class="pigments"><button type="button" class="pigment" data-copy="#242322" title="Скопировать #242322"><span class="paint" style="--paint:#242322"></span><strong>Мантия</strong><code>#242322</code><span>Глубокая тень в складках</span></button>
-        <button type="button" class="pigment" data-copy="#505C36" title="Скопировать #505C36"><span class="paint" style="--paint:#505C36"></span><strong>Лоза</strong><code>#505C36</code><span>Листья ближе к свету</span></button>
-        <button type="button" class="pigment" data-copy="#BF792C" title="Скопировать #BF792C"><span class="paint" style="--paint:#BF792C"></span><strong>Охра</strong><code>#BF792C</code><span>Шерсть и тёплые рефлексы</span></button>
-        <button type="button" class="pigment" data-copy="#E3B966" title="Скопировать #E3B966"><span class="paint" style="--paint:#E3B966"></span><strong>Янтарь</strong><code>#E3B966</code><span>Свет на стекле и камне</span></button>
-        <button type="button" class="pigment" data-copy="#F3E9D6" title="Скопировать #F3E9D6"><span class="paint" style="--paint:#F3E9D6"></span><strong>Пергамент</strong><code>#F3E9D6</code><span>Бумага и светлая шерсть</span></button></div>
-      <div class="study-grid">
-        <section class="study-block"><h3 class="study-title">Надписи</h3>
-          <button type="button" class="font-copy" data-copy="Oglavie"><span class="specimen-display">Обитель</span><span><b data-value>Oglavie</b> · заголовки</span></button>
-          <button type="button" class="font-copy" data-copy="Georgia"><span class="specimen-serif">Утренняя глава</span><span><b data-value>Georgia</b> · книжный текст</span></button>
+          </a><figcaption><strong>Трактир.</strong> Свет ламп отражается в стекле кружки и на деревянной столешнице.</figcaption></figure>
+            <figure><a class="art-link" href="assets/artbook/garden.webp" data-art data-title="Хмельник" data-note="Образец глубины. Ряды террас и арок уменьшаются к горизонту." aria-label="Рассмотреть работу «Первый побег»">
+            <img src="assets/artbook/garden-small.webp" srcset="assets/artbook/garden-small.webp 768w, assets/artbook/garden.webp 1664w" sizes="(max-width: 720px) 90vw, 32vw" alt="Террасный монастырский сад на рассвете. Среди огромных листьев и шишек хмеля маленький монах ухаживает за лозой." loading="lazy" width="1664" height="936">
+            <span class="enlarge-mark" aria-hidden="true">⤢</span>
+          </a><figcaption><strong>Хмельник.</strong> Повтор арок задаёт глубину. На переднем плане различим побег в лапах героя.</figcaption></figure></div>
         </section>
-        <section class="study-block"><h3 class="study-title">Промты</h3>
-          <p>В шаблоне полотна замените <code>{THEME_STORY}</code> своей сценой. Карточку персонажа можно приложить как референс.</p>
-          <details><summary>Полотно · 16:9</summary><div class="prompt-body"><p lang="en" id="prompt-panorama">A wide-angle oil painting on canvas. Heavy impasto, rich visible paint texture and palette-knife strokes.
+        <section class="spec-section" id="arcana" aria-labelledby="arcana-title">
+          <h2 id="arcana-title">Карта Таро</h2>
+          <div class="card-study"><figure><a class="art-link" href="assets/artbook/fool.webp" data-art data-title="Аркан 0 · Шут" data-note="Образец вертикальной карты 2:3." aria-label="Рассмотреть работу «Шут»">
+            <img src="assets/artbook/fool-small.webp" srcset="assets/artbook/fool-small.webp 600w, assets/artbook/fool.webp 1024w" sizes="(max-width: 600px) 65vw, 240px" alt="Карта Таро. Маленький хомяк-монах с узелком и белой собакой стоит у залитого солнцем обрыва." loading="lazy" width="1024" height="1536">
+            <span class="enlarge-mark" aria-hidden="true">⤢</span>
+          </a></figure>
+          <dl class="rule-list"><div><dt>Формат</dt><dd>Вертикаль 2:3. В верхней части рамки поставьте цифру 0, в нижней — название «ШУТ».</dd></div>
+            <div><dt>Сюжет</dt><dd>Освещённый солнцем уступ над туманной пропастью. Герой смотрит вверх, за плечом узелок на палочке, у лап подпрыгивает маленькая белая собака.</dd></div>
+            <div><dt>Обрамление</dt><dd>Хмель растёт из камня и продолжается в орнаменте рамки. Проверьте, что рамка целиком входит в кадр и обе надписи читаются в уменьшенном размере.</dd></div></dl></div>
+        </section>
+        <section class="spec-section" id="writing" aria-labelledby="writing-title">
+          <h2 id="writing-title">Стиль текста</h2>
+          <p>Для художественных текстов летописи используйте возвышенную, псевдорелигиозную речь. Объём одного текста — <strong>150–300 слов</strong>.</p>
+          <dl class="rule-list"><div><dt>Голос</dt><dd>Обращайтесь к Великому Пивоварусу как к божеству. Выберите жанр до написания: молитва, легенда, проклятие, гимн или сказание.</dd></div>
+            <div><dt>Лексика</dt><dd>Стройте образы из действий пивовара и свойств ингредиентов. Например, в молитве о терпении образ для сравнения даёт медленное брожение сусла.</dd></div>
+            <div><dt>Интонация</dt><dd>Торжественная и мистическая. Лёгкая эпическая ирония возникает из сопоставления высокого слога с ремеслом. Исключите разговорные обороты и шутливые реплики.</dd></div></dl>
+          <h3>Порядок текста</h3>
+          <ol class="prose-order"><li>Откройте текст торжественным обращением.</li><li>Разверните просьбу, наставление или проклятие через образы пивоварения.</li><li>Сформулируйте мысль о мастерстве, пиве или духе ремесла.</li><li>Завершите сакральной формулой, например «Аминь».</li></ol>
+          <a class="section-link" href="#text-prompt">Открыть авторский промт</a>
+        </section>
+        <section class="spec-section" id="prompts" aria-labelledby="prompts-title">
+          <h2 id="prompts-title">Промты</h2>
+          <div class="prompts"><details class="prompt" id="text-prompt" open>
+            <summary>Художественный текст<span>RU</span></summary>
+            <div class="prompt-content"><p>Укажите тему и выберите один формат в последних двух строках.</p>
+              <button class="plain-control" type="button" data-copy-from="prompt-prose">Скопировать промт</button>
+              <pre lang="ru" id="prompt-prose">Напиши художественный текст в псевдорелигиозном и эпическом стиле о мире Великого Пивоваруса.
 
-The narrative: {THEME_STORY}.
+Требования к стилю:
 
-A tiny Syrian golden hamster with ochre fur and a white chest patch wears a heavy black monk's mantle. Keep him at realistic scale, off-centre in a vast scene. Give him a scroll in a library, a frothy beer mug in a tavern, or a vine to tend in a garden.
+* язык возвышенный, торжественный, напоминающий молитвы, древние сказания или священные тексты
+* использовать метафоры и образы, связанные с пивоварением (солод, хмель, дрожжи, сусло, кеги, бочки, пена, аромат)
+* текст должен звучать как легенда, молитва, пророчество, благословение или проклятие
+* присутствует обращение к Великому Пивоварусу как к божественной сущности
+* атмосфера мистическая, вдохновляющая и немного иронично-эпическая
 
-Oversized green hop cones and vines merge with the architecture and terrain. Use dramatic Rembrandt lighting, a vibrant palette and a mystical, scholarly atmosphere. Cinematic wide shot, 16:9.</p><button type="button" class="plain-control" data-copy-from="prompt-panorama">Скопировать промт</button></div></details>
-          <details><summary>Карта «Шут» · 2:3</summary><div class="prompt-body"><p lang="en" id="prompt-tarot">A vertical tarot card. Place "0" at the top and "ШУТ" at the bottom. Enclose the scene in an ornate botanical border.
+Структура текста:
 
-A vast, sun-drenched cliff overlooks a misty abyss. A tiny Syrian golden hamster with ochre fur and a white chest patch wears a heavy black monk's mantle. He stands at the cliff edge, carrying a tiny bindle on a twig and looking joyfully upward. A little white dog leaps at his feet.
+1. Торжественное обращение или вступление
+2. Основная часть с образными описаниями, просьбами, наставлениями или проклятиями
+3. Философская мысль о пиве, мастерстве или духе пивоварения
+4. Завершающая фраза в духе священного текста (например: «Аминь» или аналог)
 
-Weave oversized green hop cones and vines into the rocky terrain. Wide-angle oil painting, thick palette-knife impasto, dramatic Rembrandt lighting and a vibrant palette. Vertical format, 2:3.</p><button type="button" class="plain-control" data-copy-from="prompt-tarot">Скопировать промт</button></div></details>
+Дополнительно:
+
+* длина 150–300 слов
+* использовать богатые метафоры
+* избегать современного разговорного языка
+* текст должен ощущаться как часть древнего культа пивоваров
+
+Тема текста: [вставь тему здесь]
+Формат текста: [молитва / легенда / проклятие / гимн / сказание]</pre>
+            </div></details>
+          <details class="prompt" id="landscape-prompt">
+            <summary>Панорамное полотно<span>EN</span></summary>
+            <div class="prompt-content"><p>Подставьте описание сцены вместо {THEME_STORY} и приложите карточку персонажа.</p>
+              <button class="plain-control" type="button" data-copy-from="prompt-panorama">Скопировать промт</button>
+              <pre lang="en" id="prompt-panorama">A wide-angle masterpiece oil painting on canvas, heavy impasto technique with rich, visible paint texture.
+
+The Narrative: {THEME_STORY}.
+
+The Character Integration: At a realistic, tiny scale, a Syrian golden hamster (ochre fur, white chest patch) in a heavy black monk's mantle is integrated into the scene. His actions and the object he holds are contextually adapted to the environment: if the scene is a library, he reads a tiny scroll; if a tavern, he holds a frothy beer mug; if a garden, he tends to the vines. He is always proportionally small, a hidden allegorical detail within the vast landscape.
+
+Botanical Surrealism: Oversized, stylized green hop cones and vines are architecturally woven into the scene, merging with the structures and terrain.
+
+Technique & Style: Dramatic Rembrandt lighting (chiaroscuro), vibrant palette, thick layers of oil paint applied with a palette knife. Dynamic, non-centered composition. The atmosphere is mystical, scholarly, and allegorical.
+
+Format: Cinematic wide shot, --ar 16:9</pre>
+            </div></details>
+          <details class="prompt" id="tarot-prompt">
+            <summary>Карта «Шут»<span>EN</span></summary>
+            <div class="prompt-content"><p>Подставьте ШУТ вместо {THEME_STORY} для подписи внизу карты.</p>
+              <button class="plain-control" type="button" data-copy-from="prompt-tarot">Скопировать промт</button>
+              <pre lang="en" id="prompt-tarot">A vertical tarot card design featuring {THEME_STORY} at the bottom and "0" at the top. The central image is a wide-angle masterpiece oil painting, heavy impasto technique with rich paint texture. The Narrative: A vast, sun-drenched cliff edge overlooking a misty abyss, symbolizing infinite potential. The Character: At a realistic, tiny scale, a Syrian golden hamster in a black monk's mantle stands at the edge, carrying a tiny bindle on a twig, gazing upward joyfully. A tiny white dog leaps at his feet. Details: Oversized green hop cones and vines woven into the rocky terrain. Dramatic Rembrandt lighting, vibrant palette, thick layers of oil paint. The scene is enclosed in an ornate mystical border. --ar 2:3.</pre>
+            </div></details></div>
         </section>
       </div>
-      <p class="copy-status" role="status" aria-live="polite"></p>
-    </div></section>
+    </div>
+    <p class="copy-status" role="status" aria-live="polite"></p>
   </main>
   <dialog class="art-viewer" aria-labelledby="view-title">
     <div class="viewer-panel">

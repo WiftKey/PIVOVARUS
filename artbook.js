@@ -38,7 +38,7 @@ if (typeof viewer.showModal === 'function') {
 
 const status = document.querySelector('.copy-status');
 let statusTimer;
-document.querySelector('.studio-section').addEventListener('click', async event => {
+document.querySelector('.guide-body').addEventListener('click', async event => {
   const button = event.target.closest('[data-copy], [data-copy-from]');
   if (!button) return;
   const source = button.dataset.copyFrom;
@@ -60,9 +60,9 @@ document.querySelector('.studio-section').addEventListener('click', async event 
 
 const study = document.querySelector('.composition');
 const captions = {
-  whole: 'Тёмная арка слева и янтарное окно справа задают глубину. Диагональ света ведёт взгляд к столу.',
-  vine: 'Лоза обвивает каменную колонну. Свет задевает верхние чешуйки шишки и подчёркивает след мастихина.',
-  reader: 'Свиток ловит луч из окна. Рядом с ним видны охристая мордочка и край чёрного капюшона.'
+  whole: 'Арка слева задаёт передний план. Главный свет входит из окна справа и по диагонали попадает на стол.',
+  vine: 'Следуйте изгибу колонны при построении лозы. Рельефные мазки на верхних чешуйках показывают, с какой стороны падает свет.',
+  reader: 'Сопоставьте фигуру с книгами и чернильницей. Освещённый край морды и свиток должны читаться на фоне тёмной мантии.'
 };
 study.addEventListener('click', event => {
   const button = event.target.closest('[data-detail]');
@@ -74,3 +74,14 @@ study.addEventListener('click', event => {
     choice.setAttribute('aria-pressed', String(choice === button));
   });
 });
+
+function openLinkedPrompt() {
+  const target = document.getElementById(location.hash.slice(1));
+  const prompt = target?.closest('details.prompt');
+  if (prompt) prompt.open = true;
+}
+window.addEventListener('hashchange', openLinkedPrompt);
+document.querySelector('.section-link').addEventListener('click', () => {
+  document.getElementById('text-prompt').open = true;
+});
+openLinkedPrompt();
